@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "wayland-clipboard-sanitizer"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+description = "Wayland_Clipboard_Sanitizer"
+[project.scripts]
+wayland-clipboard-sanitizer = "wayland_clipboard_sanitizer:main"
+[project.urls]
+Homepage = "https://github.com/Spaceman4u42/Wayland_Clipboard_Sanitizer"
+Storefront = "https://Spaceman4u42.github.io"
+Funding = "https://paypal.me/JonathanDurbin111"
+Sponsor = "https://github.com/sponsors/Spaceman4u42"
